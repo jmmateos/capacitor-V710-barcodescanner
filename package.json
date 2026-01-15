@@ -1,7 +1,7 @@
 {
   "name": "capacitor-v710-barcodescanner",
   "version": "1.0.0",
-  "description": "Capacitor plugin for V710 barcode scanner (Android).",
+  "description": "Capacitor plugin for Handheld V710 barcode scanner (Android).",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
   "types": "dist/esm/index.d.ts",
