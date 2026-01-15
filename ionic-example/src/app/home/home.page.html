@@ -1,0 +1,44 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Blank
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Prueba 5</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div id="container">
+    <strong>V710 Barcode Scanner disponible: {{ disponible }}</strong>
+    <ion-button (click)="checkAvailability()">
+      Check Availability
+    </ion-button>
+
+    <ion-button (click)="registerScanningReceiver()">
+      Start Scanner
+    </ion-button>
+
+    <ion-button (click)="unregisterScanningReceiver()">
+      Stop Scanner
+    </ion-button>
+
+    <ion-button (click)="registerScanDataReceiver()">
+      Register Scan Data Receiver
+    </ion-button>
+    <ion-button (click)="unregisterScanDataReceiver()">
+      Unregister Scan Data Receiver
+    </ion-button>
+    <ion-button (click)="clearEvents()">
+      Clear Events
+    </ion-button>
+    <div>
+      <strong>Scanning Event:</strong>
+      <pre>{{ scanningEvent | json }}</pre>
+    </div>
+  </div>
+</ion-content>
